@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f0d0e;
+    color: #e5e5e5;
+    font-family: 'Century Gothic', 'Segoe UI', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 30px 20px;
+}
+
+h1 {
+    color: #c1121f;
+    font-size: 36px;
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: #fdf0d5; /* Crema suave */
+    font-size: 22px;
+    margin-top: 0;
+    font-weight: 400;
+}
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.caja {
+    width: 280px;
+    min-height: 220px;
+    background-color: #1a1618;
+    border: 1px solid #780000;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.caja p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 10px 0 0 0;
+    color: #a8a2a6;
+}
+
+.img-caja {
+    width: 40px;
+    height: auto;
+    margin-top: 12px;
+    opacity: 0.9;
+}
+
+.seccion-resumen {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    text-align: left;
+    padding: 0 10px;
+}
+
+.seccion-resumen h2 {
+    color: #c1121f;
+    font-size: 24px;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.seccion-resumen p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #c7c2c5;
+}
+
+.img-final {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 2px;
+    border: none;
+    display: block;
+    margin: 0 auto;
+}
